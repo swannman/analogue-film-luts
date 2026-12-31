@@ -20,19 +20,21 @@ Each sheet shows three photos with Analogue's Neutral look and then with each LU
 
 | Files | Represents | Era | Character |
 |---|---|---|---|
-| `technicolor-soft.cube`<br>`technicolor-hard.cube` | Three-strip Technicolor dye-transfer prints | 1930s to 1960s | Teal-leaning skies, golden highlights, cool shadows, pure reds. The most stylized of the set. |
-| `cibachrome-soft.cube`<br>`cibachrome-hard.cube` | Cibachrome (later Ilfochrome) prints made from slides | 1960s onward | The highest contrast and saturation here, with clean, neutral whites. |
-| `kodachrome-original-soft.cube`<br>`kodachrome-original-hard.cube` | The original Kodachrome slide film | Before 1961 | Warm overall, dark blue skies, deep reds, heavy greens. |
-| `kodachrome-x-soft.cube`<br>`kodachrome-x-hard.cube` | Kodachrome-X slide film | 1962 onward | Contrasty and saturated, with a strong blue sky. |
-| `slide-soft.cube`<br>`slide-hard.cube` | A projected Kodachrome II-style slide | 1960s | The gentlest of the set: cool, dark greens and rich pinks without extra punch. The other Kodachrome looks were built from this one. |
-| `ektachrome-e100vs-soft.cube`<br>`ektachrome-e100vs-hard.cube` | Kodak Ektachrome E100VS slide film | Late 1990s to 2000s | Warm and vivid, with strong reds and yellows and a deep blue sky. |
-| `fortia-sp-soft.cube`<br>`fortia-sp-hard.cube` | Fujichrome Fortia SP slide film | Mid-2000s | The most saturated color here, with a magenta lean and a violet-blue sky. |
+| `Technicolor soft.cube`<br>`Technicolor hard.cube` | Three-strip Technicolor dye-transfer prints | 1930s to mid-1970s | Teal-leaning skies, golden highlights, cool shadows, pure reds. The most stylized of the set; the teal sky is this LUT's interpretation, not a measured property of the process. |
+| `Cibachrome soft.cube`<br>`Cibachrome hard.cube` | Cibachrome (later Ilfochrome) prints made from slides | 1960s onward | The highest contrast and saturation here. |
+| `Kodachrome original soft.cube`<br>`Kodachrome original hard.cube` | The original Kodachrome slide film | 1935 to early 1960s | Warm overall, dark blue skies, deep reds, heavy greens. |
+| `Kodachrome X soft.cube`<br>`Kodachrome X hard.cube` | Kodachrome-X slide film | 1962 onward | Contrasty and saturated, with a strong blue sky. |
+| `Kodachrome Slide soft.cube`<br>`Kodachrome Slide hard.cube` | A projected Kodachrome II-style slide | 1960s | The gentlest of the set: cool, dark greens and rich pinks without extra punch. The other Kodachrome looks were built from this one. |
+| `Ektachrome E100VS soft.cube`<br>`Ektachrome E100VS hard.cube` | Kodak Ektachrome E100VS slide film | 1999 to 2012 | Vivid, with strong reds and yellows and a deep blue sky. Close in character to Kodachrome X. |
+| `Fortia SP soft.cube`<br>`Fortia SP hard.cube` | Fujichrome Fortia SP slide film | Mid-2000s | The most saturated color here, with a magenta lean and a violet-blue sky. |
 
 Dates are approximate.
 
 ## Importing into Analogue
 
-First get the `.cube` files onto your iPhone. Download them from this page (or use **Code > Download ZIP** and unzip it) and save them to the Files app.
+Analogue is free to download; its App Store listing says all features are available with a subscription or a one-time purchase.
+
+First get the `.cube` files onto your iPhone. Download them from this page (or use **Code > Download ZIP** and unzip it) and save them to the Files app. Each file is about 7 MB.
 
 Then import each one, either way:
 
@@ -53,7 +55,7 @@ Then import each one, either way:
 
 Check the LUT type before saving: if **Conversion** is selected, switch it to **Creative**. If you already saved one as Conversion, edit that LUT, change its **LUT Type** to **Creative**, and save again.
 
-The same screen has a **Display Name** field if you want a friendlier name. Imported LUTs appear under **My Presets**. These steps follow the [Analogue presets documentation](https://analoguecapture.com/docs/1.7/presets/) for version 1.7; check there if the app has changed.
+Analogue names an imported LUT after its file, so each one arrives with a readable name such as "Technicolor soft". The same screen has a **Display Name** field if you want to change it. Imported LUTs appear under **My Presets**. These steps follow the [Analogue presets documentation](https://analoguecapture.com/docs/1.7/presets/) for version 1.7; check there if the app has changed.
 
 ### Why Creative and not Conversion
 
@@ -66,19 +68,21 @@ Every LUT in this repo expects Rec.709 input, so it must be imported as **Creati
 
 ## Soft and hard versions
 
-The two versions of a look have the same color and the same midtones and highlights. They differ only in how dark the shadows go.
+The two versions of a look share the same color treatment and are identical from the middle of the tonal range up. They differ only in how dark the shadows go.
 
-- **Soft** keeps shadows open. Deep shadows are a little darker than the original image, and everything from the lower midtones up is slightly brighter.
+- **Soft** keeps shadows open. Deep shadows are up to a stop darker than the original image, lower midtones are unchanged, and midtones are about half a stop brighter.
 - **Hard** makes shadows dense, closer to a projected slide. Anything in the darker third of the image is pulled down substantially.
 
 Typical change in brightness, in stops, by how bright a tone was before the LUT:
 
 | Version | 5% | 10% | 20% | 30% | 50% |
 |---|---|---|---|---|---|
-| Soft | -0.7 | -0.2 | +0.2 | +0.3 | +0.6 |
-| Hard | -2.1 | -1.8 | -1.0 | 0.0 | +0.6 |
+| Soft | -0.9 | -0.5 | 0.0 | +0.1 | +0.5 |
+| Hard | -2.1 | -1.9 | -1.3 | -0.2 | +0.5 |
 
-These figures are for `technicolor`. The other looks are within a few tenths of a stop, except that `slide` runs slightly brighter in the shadows.
+These figures are for Technicolor. The other looks are within about 0.3 stop, except that Kodachrome Slide runs up to 0.4 stop brighter in the shadows.
+
+The preview photos above contain few deep shadows, so the two contact sheets look alike. The difference shows in backlit and shaded scenes.
 
 Which to use:
 
@@ -90,17 +94,19 @@ Both versions follow the brightness of Analogue's own Neutral look through the m
 
 ## Things to know
 
-- **Skin and near-neutral tones run warm.** Pale skin, sand and beige walls shift toward peach or gold, most of all in `technicolor`.
+- **Skin and near-neutral tones run warm.** Pale skin, sand and beige walls shift toward peach or gold, most of all in Technicolor.
 - **White objects in open shade pick up a blue cast**, because the looks add saturation and some tint the shadows cool.
-- **`technicolor` shifts every blue toward teal**, not only sky. Blue clothing and water lean the same way.
-- **Very saturated subjects can clip.** A bright red flower or a neon sign may flatten into a single patch of color.
+- **Technicolor shifts every blue toward teal**, not only sky. Blue clothing and water lean the same way.
+- **Very saturated subjects lose some detail.** Colors near the limit of what the screen can show are compressed, so a bright red flower or a neon sign can look flatter than in the original.
+- **Noise in flat grey areas gets more colorful**, because the looks roughly double the color of near-neutral tones.
 - **No grain.** A LUT only remaps color, so film grain is not part of these looks.
 
 ## Technical details
 
-- Format: 3D `.cube`, 33 x 33 x 33 (one of the two sizes Analogue imports, the other being 65), input and output range 0 to 1.
+- Format: 3D `.cube`, 65 x 65 x 65 (one of the two sizes Analogue imports, the other being 33), input and output range 0 to 1.
 - Input and output: Rec.709 (display-referred), matching what Analogue hands to a Creative LUT.
 - Tuned on iPhone frames captured with Analogue using an identity LUT as the reference.
+- Each look is a smooth model in the Oklab color space: a tone curve and tint for greys, plus a hue shift, saturation curve and brightness change for each color. Colors outside Rec.709 are rolled off gradually. An earlier 33-point version, still in the commit history, showed banding in near-grey gradients; this version replaces it.
 
 ## License
 
@@ -108,4 +114,4 @@ MIT. Use these however you like. See [LICENSE](LICENSE).
 
 ## Credits
 
-Made for personal use by Matt Swann with Claude. Not affiliated with or endorsed by Kodak, Fujifilm, Technicolor, Ilford or the makers of Analogue. Film and process names are used only to describe the look each LUT aims for.
+Made for personal use by Matt Swann with Claude. Not affiliated with or endorsed by Kodak, Fujifilm, Technicolor, Ciba-Geigy, Ilford or the makers of Analogue. Film and process names are used only to describe the look each LUT aims for.
