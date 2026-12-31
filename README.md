@@ -34,16 +34,32 @@ Dates are approximate.
 
 ## Importing into Analogue
 
-1. Get the `.cube` files onto your iPhone. Download them from this page (or use **Code > Download ZIP** and unzip it) and save them to the Files app.
-2. In Analogue, use the app's LUT import option and pick a `.cube` file.
-3. When Analogue asks for the **LUT Type**, choose **Creative**.
-4. Repeat for each LUT you want.
+First get the `.cube` files onto your iPhone. Download them from this page (or use **Code > Download ZIP** and unzip it) and save them to the Files app.
+
+Then import each one, either way:
+
+**From inside Analogue**
+
+1. Tap the preset name next to the gallery thumbnail to show the presets row.
+2. Tap **+** at the end of the row to open your library.
+3. Tap **My Presets**, then **Import LUT**, and pick a `.cube` file.
+4. For the LUT type, choose **Creative**.
+5. Save.
+
+**From the Files app**
+
+1. Touch and hold the `.cube` file.
+2. Tap **Open with** and choose Analogue.
+3. For the LUT type, choose **Creative**.
+4. Save.
+
+Imported LUTs appear under **My Presets**, where you can rename them. These steps follow the [Analogue presets documentation](https://analoguecapture.com/docs/1.7/presets/) for version 1.7; check there if the app has changed.
 
 ### Why Creative and not Conversion
 
 Analogue offers two LUT types on import:
 
-- **Conversion** is for LUTs that expect Apple Log input and do the Log to Rec.709 conversion themselves.
+- **Conversion** is for LUTs that expect log input (Apple Log or Fujifilm F-Log2) and do the conversion to Rec.709 themselves.
 - **Creative** is for LUTs that expect a normal Rec.709 image. Analogue converts Log to Rec.709 first and then applies the LUT.
 
 Every LUT in this repo expects Rec.709 input, so it must be imported as **Creative**. Imported as Conversion, a LUT here would be applied to flat Log footage it was never designed for, and the result will look wrong.
@@ -82,7 +98,7 @@ Both versions follow the brightness of Analogue's own Neutral look through the m
 
 ## Technical details
 
-- Format: 3D `.cube`, 33 x 33 x 33, input and output range 0 to 1.
+- Format: 3D `.cube`, 33 x 33 x 33 (one of the two sizes Analogue imports, the other being 65), input and output range 0 to 1.
 - Input and output: Rec.709 (display-referred), matching what Analogue hands to a Creative LUT.
 - Tuned on iPhone frames captured with Analogue using an identity LUT as the reference.
 
