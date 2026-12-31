@@ -4,6 +4,20 @@ Fourteen `.cube` LUTs that give photos from the [Analogue](https://apps.apple.co
 
 These are reconstructions "in the style of" each stock, built by adjusting color and tone to match the stock's known character and then tuned on real Analogue frames. They are not measured from real film.
 
+## Previews
+
+Each sheet shows three photos with Analogue's Neutral look and then with each LUT applied.
+
+**Soft shadow versions**
+
+![Contact sheet of the soft shadow versions](previews/contact-sheet-soft.jpg)
+
+**Hard shadow versions**
+
+![Contact sheet of the hard shadow versions](previews/contact-sheet-hard.jpg)
+
+These sheets are simulations. The photos were captured with Analogue's Neutral look, converted back to an approximation of the flatter image that Analogue hands to a Creative LUT, and then run through each LUT. Results in the app may differ slightly.
+
 ## The looks
 
 | Files | Represents | Era | Character |
@@ -71,6 +85,10 @@ Both versions follow the brightness of Analogue's own Neutral look through the m
 - Format: 3D `.cube`, 33 x 33 x 33, input and output range 0 to 1.
 - Input and output: Rec.709 (display-referred), matching what Analogue hands to a Creative LUT.
 - Tuned on iPhone frames captured with Analogue using an identity LUT as the reference.
+
+## License
+
+MIT. Use these however you like. See [LICENSE](LICENSE).
 
 ## Credits
 
