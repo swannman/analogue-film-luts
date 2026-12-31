@@ -41,17 +41,19 @@ Then import each one, either way:
 1. Tap the preset name next to the gallery thumbnail to show the presets row.
 2. Tap **+** at the end of the row to open your library.
 3. Tap **My Presets**, then **Import LUT**, and pick a `.cube` file.
-4. For the LUT type, choose **Creative**.
-5. Save.
+4. Under **LUT Type**, select **Creative**.
+5. Tap **Save**.
 
 **From the Files app**
 
 1. Touch and hold the `.cube` file.
 2. Tap **Open with** and choose Analogue.
-3. For the LUT type, choose **Creative**.
-4. Save.
+3. Under **LUT Type**, select **Creative**.
+4. Tap **Save**.
 
-Imported LUTs appear under **My Presets**, where you can rename them. These steps follow the [Analogue presets documentation](https://analoguecapture.com/docs/1.7/presets/) for version 1.7; check there if the app has changed.
+Check the LUT type before saving: if **Conversion** is selected, switch it to **Creative**. If you already saved one as Conversion, edit that LUT, change its **LUT Type** to **Creative**, and save again.
+
+The same screen has a **Display Name** field if you want a friendlier name. Imported LUTs appear under **My Presets**. These steps follow the [Analogue presets documentation](https://analoguecapture.com/docs/1.7/presets/) for version 1.7; check there if the app has changed.
 
 ### Why Creative and not Conversion
 
