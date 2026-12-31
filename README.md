@@ -16,8 +16,6 @@ Each sheet shows three photos with Analogue's Neutral look and then with each LU
 
 ![Contact sheet of the hard shadow versions](previews/contact-sheet-hard.jpg)
 
-These sheets are simulations. The photos were captured with Analogue's Neutral look, converted back to an approximation of the flatter image that Analogue hands to a Creative LUT, and then run through each LUT. Results in the app may differ slightly.
-
 ## The looks
 
 | Files | Represents | Era | Character |
